@@ -43,6 +43,22 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
+                <h4>Software Development Engineer Intern</h4>
+                <h5>Future Interns (F2Mont) · Online</h5>
+              </div>
+              <h3 className="career-date">May–June 2025</h3>
+            </div>
+            <p>
+              Developed full-stack applications with MongoDB, Express.js,
+              React.js, and Node.js. Designed RESTful APIs and implemented
+              authentication, CRUD operations, and responsive UI components.
+              Collaborated with the team to debug issues, optimize performance,
+              and improve scalability.
+            </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
                 <h4>Full Stack Developer</h4>
                 <h5>Logic Loop</h5>
               </div>
